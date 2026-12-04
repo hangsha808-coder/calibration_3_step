@@ -40,6 +40,8 @@
 
 - 推荐使用 Windows 64 位系统。
 - 软件使用 `_internal/runtime/envs/standalone_calibration` 中的 Python 环境。
+- GitHub 版本附带 `_internal/runtime/standalone_calibration_env.zip`。首次运行 BAT 时，如果环境目录不存在，会自动解压到项目内的相对路径。
+- Windows 虚拟环境仍可能因目标电脑的 Python 安装位置不同而不可直接复用。启动器会先验证环境；验证失败时调用 `setup_environment.bat`，使用本机 Python 3.12 和 `requirements-runtime.txt` 自动重建。
 - 如果换到新电脑且环境不存在，先安装 64 位 Python 3.12，然后执行：
 
 ```powershell

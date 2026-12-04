@@ -24,3 +24,6 @@ _internal/reference/*.xlsx
 *.tar.gz
 *.mp4
 *.ts
+
+# Portable runtime archive is intentionally versioned through Git LFS.
+!_internal/runtime/standalone_calibration_env.zip
