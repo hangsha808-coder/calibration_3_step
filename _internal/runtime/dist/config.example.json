@@ -1,0 +1,45 @@
+{
+  "source_dir": "./input",
+  "server": {
+    "host": "127.0.0.1",
+    "port": "auto"
+  },
+  "adb": {
+    "serial": "",
+    "remote_dir": "/sdcard/NR",
+    "session_glob": "*/*/*/"
+  },
+  "adb_path": "auto",
+  "bluetooth": {
+    "address": "",
+    "service_uuid": ""
+  },
+  "mvis": {
+    "work_dir": "./Calibration_results",
+    "cli": "",
+    "python": ""
+  },
+  "slam_service": {
+    "protocol": "http",
+    "host": "124.174.2.37",
+    "port": 8001,
+    "health_path": "/health",
+    "jobs_path": "/v1/slam/jobs",
+    "batches_path": "/v1/slam/batches",
+    "poll_s": 2,
+    "request_timeout_s": 60,
+    "process_timeout_s": 3600,
+    "keep_staging": false,
+    "server_cache": false
+  },
+  "kalibr_service": {
+    "protocol": "http",
+    "host": "8.149.140.93",
+    "port": 80,
+    "jobs_path": "/v1/calibration/jobs",
+    "poll_s": 2,
+    "request_timeout_s": 60,
+    "imucam_timeout_s": 3600
+  }
+}
+

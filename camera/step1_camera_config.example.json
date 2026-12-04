@@ -1,0 +1,16 @@
+{
+  "sessions": [
+    "C:\\data\\take1",
+    "C:\\data\\take2",
+    "C:\\data\\take3"
+  ],
+  "lens": "severe",
+  "board": {
+    "rows": 6,
+    "cols": 6,
+    "tag_size": 0.088,
+    "tag_spacing": 0.3,
+    "tag_border_bits": 2,
+    "tag_family": "t36h11"
+  }
+}

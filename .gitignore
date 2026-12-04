@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+
+# Calibration inputs and generated outputs
+data/
+result/
+report/
+
+# Local history, caches and machine-specific runtime
+_internal/history/
+_internal/runtime/envs/
+_internal/runtime/wheelhouse/
+_internal/runtime/dist/config.json
+camera/device_parameter_cache/
+_internal/reference/*.docx
+_internal/reference/*.xlsx
+
+# Large local archives and media
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.ts
